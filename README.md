@@ -13,7 +13,7 @@
 <hr/>
 
 <!-- Right side coding gif -->
-<img align="right" alt="coding" width="400" src="https://camo.githubusercontent.com/62cf3b1249cb16e770ea25bb3e7a12925f50065e8aa4bd0b26e805b2a10b7689/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966">
+<img align="right" alt="coding" width="400" src="https://miro.medium.com/max/1360/0*7Q3yvSIv_t0ioJ-Z.gif">
 
 ### About Me
 - Final-year **B.S. Cyber Security** student at **MUET**, Jamshoro, Pakistan
@@ -113,18 +113,18 @@
   <img src="https://media.giphy.com/media/KeUoFXwyzOksZrJ6D6/giphy.gif" width="30px"> &nbsp; <b>Streak Stats</b>
 </p>
 <p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=salmanmallah&theme=sunset-gradient&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
+  <a href="https://github.com/salmanmallah">
+    <img src="./assets/streak.svg" alt="GitHub Streak" />
   </a>
 </p>
 
 <!-- Most Used Languages -->
 <p align="center">
-  <img src="https://media.giphy.com/media/Th4eDUkNM3BYRxnzQi/giphy.gif" width="40px"> &nbsp; <b>Most Used Languages</b>
+  <img src="./assets/langs-icon.svg" width="28px" alt="Languages Icon"> &nbsp; <b>Most Used Languages</b>
 </p>
 <p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img alt="salmanmallah's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=salmanmallah&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=4E96FFFF&icon_color=F8D866&hide=Jupyter%20Notebook,Roff" height="192px"/>
+  <a href="https://github.com/salmanmallah?tab=repositories">
+    <img alt="salmanmallah's Top Languages" src="./assets/top-langs.svg" />
   </a>
 </p>
 

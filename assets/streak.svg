@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none" role="img" aria-label="GitHub Streak Stats for salmanmallah">
+  <defs>
+    <linearGradient id="sunset-bg" x1="0" y1="0" x2="495" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A2387"/>
+      <stop offset="52%" stop-color="#E94057"/>
+      <stop offset="100%" stop-color="#F27121"/>
+    </linearGradient>
+    <linearGradient id="ring-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF5D6"/>
+      <stop offset="100%" stop-color="#FFD166"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="494" height="194" rx="10" fill="url(#sunset-bg)" stroke="#FFFFFF" stroke-opacity="0.2"/>
+
+  <!-- Dividers -->
+  <line x1="165" y1="28" x2="165" y2="167" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="330" y1="28" x2="330" y2="167" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1"/>
+
+  <!-- Column 1: Total Contributions -->
+  <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+    <text x="82.5" y="76" fill="#FFFFFF" font-size="28" font-weight="700">8,347</text>
+    <text x="82.5" y="108" fill="#FFF4E6" font-size="14" font-weight="600">Total Contributions</text>
+    <text x="82.5" y="132" fill="#FFE6CC" font-size="11.5" font-weight="400">18 Jul 2021 - Present</text>
+  </g>
+
+  <!-- Column 2: Current Streak -->
+  <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+    <circle cx="247.5" cy="71" r="39" fill="none" stroke="url(#ring-grad)" stroke-width="4.5"/>
+    <!-- Flame badge -->
+    <circle cx="247.5" cy="31" r="12" fill="#C9326A"/>
+    <path d="M247.5 22.5 C249.5 26 253 28 253 32 C253 35.1 250.5 37.5 247.5 37.5 C244.5 37.5 242 35.1 242 32 C242 29.5 243.4 27.6 244.8 26.2 C244.6 27.7 245.5 28.6 246.3 28.6 C246 26.4 246.6 24.2 247.5 22.5 Z" fill="#FFD166"/>
+    <text x="247.5" y="80" fill="#FFFFFF" font-size="28" font-weight="700">75</text>
+    <text x="247.5" y="132" fill="#FFFFFF" font-size="14" font-weight="700">Current Streak</text>
+    <text x="247.5" y="155" fill="#FFE6CC" font-size="11.5" font-weight="400">14 Oct - 27 Dec</text>
+  </g>
+
+  <!-- Column 3: Longest Streak -->
+  <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+    <text x="412.5" y="76" fill="#FFFFFF" font-size="28" font-weight="700">75</text>
+    <text x="412.5" y="108" fill="#FFF4E6" font-size="14" font-weight="600">Longest Streak</text>
+    <text x="412.5" y="132" fill="#FFE6CC" font-size="11.5" font-weight="400">14 Oct - 27 Dec</text>
+  </g>
+</svg>
