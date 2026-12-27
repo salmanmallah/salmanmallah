@@ -5,101 +5,192 @@
 </picture>
 
 <h1 align="center">Hi, I'm Salman Mallah</h1>
-<h3 align="center">Cyber Security Engineer · Backend Developer · Malware Analyst</h3>
+<h3 align="center">Software Engineer · Machine Learning &amp; AI Developer · Full-Stack &amp; Android</h3>
 <p align="center">
-  <em>Building systems where security and engineering converge.</em>
+  <em>Designing, testing, and shipping scalable AI systems, backend platforms, and native mobile apps.</em>
 </p>
 
 <hr/>
 
 <!-- Right side coding gif -->
-<img align="right" alt="coding" width="400" src="https://miro.medium.com/max/1360/0*7Q3yvSIv_t0ioJ-Z.gif">
+<img align="right" alt="coding" width="380" src="https://miro.medium.com/max/1360/0*7Q3yvSIv_t0ioJ-Z.gif">
 
 ### About Me
-- Final-year **B.S. Cyber Security** student at **MUET**, Jamshoro, Pakistan
-- Currently working on **Malware Analysis** — static analysis, PE internals & ML-based malware classification (FYP)
-- Worked as **Cyber Security Researcher** at **CtechSol Ireland** *(Remote)*
-- Focused on **Static Malware Analysis, Reverse Engineering & Threat Detection**
-- Currently deepening knowledge in **ML for Security, FastAPI & PE Internals**
-- **CCNA Certified** · **Jr. Penetration Tester (THM)** · **GitHub Foundations Certified**
-- Ask me about **InfoSec, Malware Analysis, Backend Development, Python**
-- Email: [mallahsalman06@gmail.com](mailto:mallahsalman06@gmail.com)
-- LinkedIn: [linkedin.com/in/salmanmallah06](https://www.linkedin.com/in/salmanmallah06/)
-- Website: [salmanmallah.github.io](https://salmanmallah.github.io/)
+- **BS Cyber Security Graduate** from **MUET**, Jamshoro, Pakistan (`Dec 2022 - Dec 2026`, CGPA `3.28 / 4.00`)
+- **Software &amp; AI/ML Engineer** building **Python backends (FastAPI, Flask, Django)**, **PHP/Laravel 10/12** web platforms, **ML/NLP pipelines (PyTorch, scikit-learn, LightGBM)**, local LLM / agentic AI workflows, and native **Kotlin / Jetpack Compose** Android apps
+- Shipped [**Study Clock**](https://play.google.com/store/apps/details?id=com.puremode.studyclock) to **Google Play** (`v1.0.2`, 147 regions, 77/77 unit tests, 0 crashes) and published [**PackerScope**](https://pypi.org/project/packerscope/) on **PyPI** (`3.2K+` downloads in 1 month)
+- Built a **134K+ sample AI Malware Detection System** (`99.77%` LightGBM / `99.34%` RF accuracy, `0.09% - 0.27%` FPR) and **privacy-first local LLM chatbots** for healthcare backends
+- **GitHub Foundations Certified** · **Cisco Python &amp; C Essentials** · **Google Cybersecurity Certified** · **HackerRank 5-Star Gold** (Python &amp; C++)
+- Owner and Moderator of a **Software Engineering Discord Community** (4+ years), mentoring students in Python, C++, and AI (including moderating NAVTTC AI classes)
+- Open to **Software Engineer**, **AI/ML Engineer**, and **Full-Stack Developer** roles (Karachi, Lahore relocation-ready, or Remote)
+
+**Links:**
+[mallahsalman06@gmail.com](mailto:mallahsalman06@gmail.com) · [LinkedIn](https://www.linkedin.com/in/salmanmallah06/) · [Portfolio](https://salmanmallah.github.io/) · [Credly](https://www.credly.com/users/salmanmallah06) · [PyPI](https://pypi.org/project/packerscope/)
 
 ---
 
-### 🚀 Flagship Projects & Security Research
+### Flagship Projects (AI/ML, Full-Stack &amp; Mobile)
 
 <table>
   <tr>
     <td width="33%" valign="top">
       <h3 align="center">
-        <a href="https://github.com/salmanmallah/packerscope">🔍 PackerScope</a>
+        <a href="https://github.com/salmanmallah/AI-Powered-Malware-Detector-FYP">AEGIS AI Malware Detector</a>
       </h3>
       <p align="center">
-        <code>Python</code> &nbsp;•&nbsp; <code>PE Internals</code> &nbsp;•&nbsp; <code>Entropy</code>
+        <code>Python</code> &nbsp;•&nbsp; <code>LightGBM</code> &nbsp;•&nbsp; <code>PyTorch</code> &nbsp;•&nbsp; <code>Flask</code>
       </p>
-      <p>Modular framework engineered for automated PE executable packer detection, heuristic section entropy analysis, and unpacking verification for malware triage.</p>
+      <p>2,381-feature EMBER v2 static PE classifier trained on 134,435 BODMAS samples (99.77% LightGBM, 99.34% RF, 99.97% ROC-AUC, 0.09% - 0.27% FPR) with a Flask web dashboard and CLI.</p>
       <p align="center">
-        <a href="https://github.com/salmanmallah/packerscope"><b>Explore Repository »</b></a>
+        <a href="https://github.com/salmanmallah/AI-Powered-Malware-Detector-FYP"><b>Explore Repository »</b></a>
       </p>
     </td>
     <td width="33%" valign="top">
       <h3 align="center">
-        <a href="https://github.com/salmanmallah/noogen-stealer-malware-analysis">🛡️ Noogen Stealer Analysis</a>
+        <a href="https://play.google.com/store/apps/details?id=com.puremode.studyclock">Study Clock (Google Play)</a>
       </h3>
       <p align="center">
-        <code>.NET</code> &nbsp;•&nbsp; <code>Reverse Engineering</code> &nbsp;•&nbsp; <code>YARA</code>
+        <code>Kotlin</code> &nbsp;•&nbsp; <code>Jetpack Compose</code> &nbsp;•&nbsp; <code>SQLite</code> &nbsp;•&nbsp; <code>Firebase</code>
       </p>
-      <p>Multi-stage reverse engineering, payload extraction, deobfuscation workflows, and C2 intelligence for the Noogen.Validation infostealer.</p>
+      <p>Offline-first OLED focus timer and study tracker live on Google Play (v1.0.2, 147 regions). Built with Material 3, Coroutines/StateFlow, 77/77 JUnit tests, 6/6 Maestro E2E flows, and 0 crashes.</p>
       <p align="center">
-        <a href="https://github.com/salmanmallah/noogen-stealer-malware-analysis"><b>Explore Repository »</b></a>
+        <a href="https://play.google.com/store/apps/details?id=com.puremode.studyclock"><b>View on Google Play »</b></a>
       </p>
     </td>
     <td width="33%" valign="top">
       <h3 align="center">
-        <a href="https://github.com/salmanmallah/proc_dump">⚡ proc_dump</a>
+        <a href="https://github.com/salmanmallah/Library-Automation">Library Automation SaaS</a>
       </h3>
       <p align="center">
-        <code>C++</code> &nbsp;•&nbsp; <code>Win32 API</code> &nbsp;•&nbsp; <code>Memory Forensics</code>
+        <code>FastAPI</code> &nbsp;•&nbsp; <code>PostgreSQL</code> &nbsp;•&nbsp; <code>OpenCV</code> &nbsp;•&nbsp; <code>Docker</code>
       </p>
-      <p>Lightweight low-level memory acquisition utility utilizing Windows Native APIs for live process dumping and offline forensic analysis without debugger attachment.</p>
+      <p>Multi-threaded FastAPI platform with real-time OpenCV/PyZBar ISBN barcode scanning, SQLAlchemy 2.0, Alembic migrations, Argon2id + JWT 4-tier RBAC, live WebSockets, and Docker Compose.</p>
       <p align="center">
-        <a href="https://github.com/salmanmallah/proc_dump"><b>Explore Repository »</b></a>
+        <a href="https://github.com/salmanmallah/Library-Automation"><b>Explore Repository »</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/salmanmallah/laravel-local-llm">Laravel Local LLM Assistant</a>
+      </h3>
+      <p align="center">
+        <code>PHP</code> &nbsp;•&nbsp; <code>Laravel</code> &nbsp;•&nbsp; <code>Local LLM</code> &nbsp;•&nbsp; <code>REST APIs</code>
+      </p>
+      <p>Privacy-first local LLM chatbot and AI agent integration framework for Laravel healthcare backends, enabling internal query assistance with zero external data sharing.</p>
+      <p align="center">
+        <a href="https://github.com/salmanmallah/laravel-local-llm"><b>Explore Repository »</b></a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/salmanmallah/packerscope">PackerScope (PyPI)</a>
+      </h3>
+      <p align="center">
+        <code>Python</code> &nbsp;•&nbsp; <code>CLI/TUI</code> &nbsp;•&nbsp; <code>PyPI</code> &nbsp;•&nbsp; <code>CI/CD</code>
+      </p>
+      <p>Open-source Python CLI/TUI framework for PE executable packer detection and entropy heuristics with modular plugin architecture, reaching 3.2K+ PyPI downloads in 1 month.</p>
+      <p align="center">
+        <a href="https://github.com/salmanmallah/packerscope"><b>GitHub »</b></a> &nbsp;|&nbsp; <a href="https://pypi.org/project/packerscope/"><b>PyPI »</b></a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/kinza099/BigData-Text-Analytics-Platform">Big Data Text &amp; NLP Platform</a>
+      </h3>
+      <p align="center">
+        <code>PySpark</code> &nbsp;•&nbsp; <code>Hadoop HDFS</code> &nbsp;•&nbsp; <code>Flask</code> &nbsp;•&nbsp; <code>NLP</code>
+      </p>
+      <p>Distributed HDFS and Apache Spark engine for multi-format corpuses with TF-IDF keywords, Cosine/Jaccard similarity, sentiment clustering, Chart.js visuals, and PDF/Excel exports.</p>
+      <p align="center">
+        <a href="https://github.com/kinza099/BigData-Text-Analytics-Platform"><b>Explore Repository »</b></a>
       </p>
     </td>
   </tr>
 </table>
 
----
-
-### Experience
-
-| Role | Company | Period |
-|------|---------|--------|
-| Cyber Security Engineer | **CtechSol Ireland** *(Remote)* | Sep 2025 – Mar 2026 |
-| Software Engineer | **OnlineCare**, (Onsite) | Jun 2025 – Sep 2025 |
+**More Notable Builds:** [MUET Challan App (Laravel 12)](https://github.com/salmanmallah/muet-challan-app-laravel) · [Noogen Stealer RE &amp; YARA](https://github.com/salmanmallah/noogen-stealer-malware-analysis) · [proc_dump (C++ Win32 Forensics)](https://github.com/salmanmallah/proc_dump) · [Django CRUD System](https://github.com/salmanmallah/Django-CRUD-System)
 
 ---
+
+### Work Experience
+
+| Role | Company | Location | Period |
+|------|---------|----------|--------|
+| Security Researcher &amp; Web Intern | **CTECHSOL Ltd** *(CRO #814938)* | Dublin, Ireland *(Remote)* | Oct 2025 - Dec 2025 |
+| Software &amp; AI/ML Engineering Intern | **OnlineCarePK (Private) Limited** | Hyderabad, Pakistan *(Onsite)* | Jun 2025 - Sep 2025 |
+
+- **OnlineCarePK:** Built Laravel 10/12 backend modules and dashboards, integrated privacy-first local LLM chatbots (`laravel-local-llm`), and delivered 30 native Kotlin/Jetpack Compose screens (10K+ LOC) for `Emcura+`.
+- **CTECHSOL Ltd:** Contributed to `mafzaal.com` web engineering, EU data-protection research (GDPR &amp; DORA), and technical competitor analysis.
+
+---
+
+### Education
+
+- **Bachelor of Science in Cyber Security** - Mehran University of Engineering &amp; Technology (MUET), Jamshoro (`Dec 2022 - Dec 2026`, **CGPA: 3.28 / 4.00**)
+- **Relevant Coursework:** Artificial Intelligence (`A+`, 92%), Data Science &amp; Analytics (`A/A+`), Machine Learning, Big Data Analytics, Secure SDLC &amp; Software Engineering (`A`), Data Structures &amp; Algorithms, Database Systems, Operating Systems.
+
+---
+
+### Certifications &amp; Achievements
+
+- [**GitHub Foundations Certified**](https://www.credly.com/go/PJixR081) - *GitHub / Credly (Sep 2024)*
+- [**Cisco Python Essentials 1**](https://www.credly.com/badges/8a3f19ae-fdda-49d8-a706-bc1f8ec2ea67/public_url) *(Dec 2024)* · [**Cisco C Essentials 1**](https://www.credly.com/badges/97905221-2624-4886-9bc6-8c34293a164c/public_url) *(Mar 2025)*
+- [**Google Cybersecurity Certificate V2**](https://www.credly.com/badges/151a3090-b1d6-4e5e-83e7-4d4a34e2d4c9/public_url) - *Coursera / Credly*
+- [**HackerRank 5-Star Gold**](https://www.hackerrank.com/profile/salmanmallah) (Python, C++, 30 Days of Code) · [**HackerRank Python (Basic) Certified**](https://www.hackerrank.com/certificates/c2ef583169c6)
+- [**NAVTTC Web Development (3-Month Course)**](https://github.com/salmanmallah/navttc-2024) - **Position Holder** *(MUET, May 2024)*
+- **HTB Cyber Apocalypse CTF 2025** - **Top 1%** *(76 / 8,130 teams globally)*
 
 ### HackerRank Profile
 ![Banner](./salmanmallah_HackerRank.png)
 
 ---
 
-### Certifications & Achievements
+### Technical Stack
 
-- **CCNA** · CCNA Routing & Switching — *Cisco*
-- **Jr. Penetration Tester** — *TryHackMe*
-- **GitHub Foundations Certified** *(May 2026)*
-- **Python 5-Star** · **C++ 5-Star** — *HackerRank*
-- **NAVTTC Web Development** — Position Holder
-- **HEC National Skill Competency Test** *(Mar 2026)*
+**AI, Machine Learning &amp; Data**
+<p align="left">
+  <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="38" height="38"/></a>
+  <a href="https://pytorch.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="PyTorch" width="38" height="38"/></a>
+  <a href="https://scikit-learn.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit-learn" width="38" height="38"/></a>
+  <a href="https://pandas.pydata.org/" target="_blank"><img src="https://cdn.simpleicons.org/pandas/white" alt="Pandas" width="38" height="38"/></a>
+  <a href="https://opencv.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="OpenCV" width="38" height="38"/></a>
+  <a href="https://spark.apache.org/" target="_blank"><img src="https://cdn.simpleicons.org/apachespark/E25A1C" alt="Apache Spark" width="38" height="38"/></a>
+  <a href="https://hadoop.apache.org/" target="_blank"><img src="https://cdn.simpleicons.org/apachehadoop/66CCFF" alt="Apache Hadoop" width="38" height="38"/></a>
+</p>
+
+**Backend, Full-Stack &amp; Databases**
+<p align="left">
+  <a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="38" height="38"/></a>
+  <a href="https://laravel.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="Laravel" width="38" height="38"/></a>
+  <a href="https://flask.palletsprojects.com/" target="_blank"><img src="https://cdn.simpleicons.org/flask/white" alt="Flask" width="38" height="38"/></a>
+  <a href="https://www.djangoproject.com/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="38" height="38"/></a>
+  <a href="https://www.php.net" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="38" height="38"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="38" height="38"/></a>
+  <a href="https://tailwindcss.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="TailwindCSS" width="38" height="38"/></a>
+  <a href="https://www.postgresql.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="38" height="38"/></a>
+  <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="38" height="38"/></a>
+  <a href="https://www.sqlite.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="38" height="38"/></a>
+</p>
+
+**Mobile, Systems &amp; DevOps**
+<p align="left">
+  <a href="https://kotlinlang.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="38" height="38"/></a>
+  <a href="https://developer.android.com/jetpack/compose" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jetpackcompose/jetpackcompose-original.svg" alt="Jetpack Compose" width="38" height="38"/></a>
+  <a href="https://developer.android.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android" width="38" height="38"/></a>
+  <a href="https://firebase.google.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="38" height="38"/></a>
+  <a href="https://www.w3schools.com/cpp/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="38" height="38"/></a>
+  <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="38" height="38"/></a>
+  <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="38" height="38"/></a>
+  <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="38" height="38"/></a>
+  <a href="https://github.com/features/actions" target="_blank"><img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions" width="38" height="38"/></a>
+  <a href="https://www.gnu.org/software/bash/" target="_blank"><img src="https://cdn.simpleicons.org/gnubash/white" alt="Bash" width="38" height="38"/></a>
+</p>
 
 ---
 
-### GitHub Stats & Activity
+### GitHub Stats &amp; Activity
 
 <!-- Profile Views -->
 <p align="left">
@@ -153,62 +244,18 @@
 
 <p align="left">
   <a href="https://linkedin.com/in/salmanmallah06" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="salmanmallah06" height="30" width="40" />
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
   </a>
   <a href="https://www.hackerrank.com/profile/salmanmallah" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="salmanmallah" height="30" width="40" />
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" height="30" width="40" />
   </a>
-  <a href="https://tryhackme.com/p/salmanmallah" target="_blank">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/tryhackme.svg" alt="salmanmallah" height="30" width="40" />
+  <a href="https://www.credly.com/users/salmanmallah06" target="_blank">
+    <img src="https://cdn.simpleicons.org/credly/FF6B00" alt="Credly" height="30" width="40" />
+  </a>
+  <a href="https://play.google.com/store/apps/details?id=com.puremode.studyclock" target="_blank">
+    <img src="https://cdn.simpleicons.org/googleplay/41C97F" alt="Google Play" height="30" width="40" />
   </a>
   <a href="https://discord.gg/ucDPKJGKUm" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord" height="30" width="40" />
   </a>
-</p>
-
----
-
-### Languages and Tools
-
-<p align="left">
-  <a href="https://www.gnu.org/software/bash/" target="_blank"><img src="https://cdn.simpleicons.org/gnubash" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/></a>
-  <a href="https://www.php.net" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/></a>
-  <a href="https://laravel.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" width="40" height="40"/></a>
-  <a href="https://flask.palletsprojects.com/" target="_blank"><img src="https://cdn.simpleicons.org/flask/white" width="40" height="40"/></a>
-  <a href="https://www.djangoproject.com/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="40" height="40"/></a>
-  <a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="40" height="40"/></a>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://www.postgresql.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://mariadb.org/" target="_blank"><img src="https://cdn.simpleicons.org/mariadb/white" width="40" height="40"/></a>
-  <a href="https://www.sqlite.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" width="40" height="40"/></a>
-  <a href="https://scikit-learn.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40" height="40"/></a>
-  <a href="https://pandas.pydata.org/" target="_blank"><img src="https://cdn.simpleicons.org/pandas/white" width="40" height="40"/></a>
-  <a href="https://pytorch.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="40" height="40"/></a>
-  <a href="https://www.tensorflow.org" target="_blank"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="40" height="40"/></a>
-  <a href="https://seaborn.pydata.org/" target="_blank"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="40" height="40"/></a>
-  <a href="https://opencv.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" width="40" height="40"/></a>
-  <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40"/></a>
-  <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://www.nginx.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/></a>
-  <a href="https://heroku.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" width="40" height="40"/></a>
-  <a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://getbootstrap.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="40" height="40"/></a>
-  <a href="https://tailwindcss.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40" height="40"/></a>
-  <a href="https://www.selenium.dev" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/selenium/selenium-original.svg" width="40" height="40"/></a>
-  <a href="https://www.arduino.cc/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" width="40" height="40"/></a>
-  <a href="https://www.figma.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="40" height="40"/></a>
-  <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"><img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" width="40" height="40"/></a>
-  <a href="https://www.photoshop.com/en" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-original.svg" width="40" height="40"/></a>
-  <a href="https://www.chartjs.org" target="_blank"><img src="https://www.chartjs.org/media/logo-title.svg" width="40" height="40"/></a>
-  <a href="https://materializecss.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/materializecss/materializecss-original.svg" width="40" height="40"/></a>
-  <a href="https://www.java.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/></a>
-  <a href="https://www.oracle.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" width="40" height="40"/></a>
-  <a href="https://www.mathworks.com/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" width="40" height="40"/></a>
-  <a href="https://www.adobe.com/products/xd.html" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/xd/xd-plain.svg" width="40" height="40"/></a>
 </p>
