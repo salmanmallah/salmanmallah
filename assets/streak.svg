@@ -19,7 +19,7 @@
 
   <!-- Column 1: Total Contributions -->
   <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
-    <text x="82.5" y="76" fill="#FFFFFF" font-size="28" font-weight="700">8,462</text>
+    <text x="82.5" y="76" fill="#FFFFFF" font-size="28" font-weight="700">8,493</text>
     <text x="82.5" y="108" fill="#FFF4E6" font-size="14" font-weight="600">Total Contributions</text>
     <text x="82.5" y="132" fill="#FFE6CC" font-size="11.5" font-weight="400">18 Jul 2021 - Present</text>
   </g>
@@ -30,15 +30,15 @@
     <!-- Flame badge -->
     <circle cx="247.5" cy="31" r="12" fill="#C9326A"/>
     <path d="M247.5 22.5 C249.5 26 253 28 253 32 C253 35.1 250.5 37.5 247.5 37.5 C244.5 37.5 242 35.1 242 32 C242 29.5 243.4 27.6 244.8 26.2 C244.6 27.7 245.5 28.6 246.3 28.6 C246 26.4 246.6 24.2 247.5 22.5 Z" fill="#FFD166"/>
-    <text x="247.5" y="80" fill="#FFFFFF" font-size="28" font-weight="700">80</text>
+    <text x="247.5" y="80" fill="#FFFFFF" font-size="28" font-weight="700">81</text>
     <text x="247.5" y="132" fill="#FFFFFF" font-size="14" font-weight="700">Current Streak</text>
-    <text x="247.5" y="155" fill="#FFE6CC" font-size="11.5" font-weight="400">14 Oct 2026 - 1 Jan</text>
+    <text x="247.5" y="155" fill="#FFE6CC" font-size="11.5" font-weight="400">14 Oct 2026 - 2 Jan</text>
   </g>
 
   <!-- Column 3: Longest Streak -->
   <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
-    <text x="412.5" y="76" fill="#FFFFFF" font-size="28" font-weight="700">80</text>
+    <text x="412.5" y="76" fill="#FFFFFF" font-size="28" font-weight="700">81</text>
     <text x="412.5" y="108" fill="#FFF4E6" font-size="14" font-weight="600">Longest Streak</text>
-    <text x="412.5" y="132" fill="#FFE6CC" font-size="11.5" font-weight="400">14 Oct 2026 - 1 Jan</text>
+    <text x="412.5" y="132" fill="#FFE6CC" font-size="11.5" font-weight="400">14 Oct 2026 - 2 Jan</text>
   </g>
 </svg>
